@@ -1,0 +1,6 @@
+auto-editor
+scenedetect[opencv]
+whisperx
+anthropic
+gradio
+pytest

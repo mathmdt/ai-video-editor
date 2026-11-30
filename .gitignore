@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+# médias (sources et rendus) jamais versionnés
+*.mp4
+*.mov
+*.mkv
+*.wav
+outputs/
+uploads/
